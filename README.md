@@ -1,0 +1,1 @@
+Loan Repayment Prediction Using Classifiers applies machine learning models to predict whether a borrower will repay a loan based on historical data. Using classifiers like Decision Trees, Random Forest, and SVM, the system analyzes factors such as income, credit score, and loan details to classify repayment behavior.
